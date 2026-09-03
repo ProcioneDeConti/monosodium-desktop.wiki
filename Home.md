@@ -1,4 +1,4 @@
-# Monosodium Desktop
+# Monosodium Desktop - Procione DeConti
 
 An unofficial Windows desktop client for [e621](https://e621.net) and [e6AI](https://e6ai.net). It is the desktop counterpart to [MonosodiumPDC](https://github.com/ProcioneDeConti/MonosodiumPDC), the same author's Android client.
 
