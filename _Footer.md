@@ -1,0 +1,1 @@
+Monosodium Desktop is an unofficial client and is not affiliated with e621 or e6AI. [Source](https://github.com/ProcioneDeConti/monosodium-desktop) - [Releases](https://github.com/ProcioneDeConti/monosodium-desktop/releases) - [License](https://github.com/ProcioneDeConti/monosodium-desktop/blob/master/LICENSE)
