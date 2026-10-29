@@ -16,6 +16,7 @@
 - [Forum and messages](Forum-and-Messages)
 - [Artists and the wiki](Artists-and-the-Wiki)
 - [Reverse image search](Reverse-Image-Search)
+- [Games and Gus](Games-and-Gus)
 
 **Configuration**
 - [Settings reference](Settings-Reference)

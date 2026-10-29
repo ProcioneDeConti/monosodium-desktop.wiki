@@ -29,6 +29,7 @@ This wiki is the full manual. Most of it is also available inside the app under 
 | Forum browsing and replies, dmail | [Forum and messages](Forum-and-Messages) |
 | Artist panels and the tag wiki browser | [Artists and the wiki](Artists-and-the-Wiki) |
 | Drag an image in to look it up on SauceNAO | [Reverse image search](Reverse-Image-Search) |
+| Pocket Gus, Talk to Gus (not an AI - all local), and the post games | [Games and Gus](Games-and-Gus) |
 | Every settings section explained | [Settings reference](Settings-Reference) |
 | Where data lives, the password lock, backup/restore, factory reset | [Data, privacy and security](Data-Privacy-and-Security) |
 | Close-to-tray, the global hotkey, notifications | [Tray, hotkey and notifications](Tray-Hotkey-and-Notifications) |

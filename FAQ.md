@@ -42,5 +42,8 @@ There is no recovery. You will have to reset (which erases the encrypted data) u
 **Is it AI-generated?**
 Parts of it, and some of its dependencies, were written with AI assistance - the author is upfront about this in the README's disclaimer. If that bothers you, do not use it.
 
+**Is Gus (Talk to Gus) an AI chatbot?**
+No. He is hand-written rules plus a small local Markov "babbler" - no LLM, no online AI service, and nothing you type to him leaves your machine. See [Games and Gus](Games-and-Gus#is-gus-an-ai).
+
 **How do I report a bug or ask for a feature?**
 Open an [issue](https://github.com/ProcioneDeConti/monosodium-desktop/issues). Include your Windows version and the app version from **Menu -> About**.
